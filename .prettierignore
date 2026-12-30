@@ -1,7 +1,0 @@
-.next
-node_modules
-dist
-coverage
-prototype
-package-lock.json
-next-env.d.ts
